@@ -2,7 +2,7 @@
 
 I'm a web developer and IT executive from Dhaka, Bangladesh. Most of my work is building and running websites for small businesses: online stores, ERP and invoicing systems, company profile sites, and the hosting and servers behind them.
 
-Right now I work in the IT department at Ma Logistics, and I'm the COO at [AVENX BD](https://avenx.bd), where I look after the tech side and day-to-day operations. On the side I do remote web development for Duranta Online, an ISP here in Bangladesh.
+Right now I work in the IT department at Ma Logistics, and I work with [AVENX BD](https://avenx.bd) on their websites, online shops and ERP. On the side I do remote web development for Duranta Online, an ISP here in Bangladesh.
 
 Before that I spent five years at SGS in the testing, inspection and certification industry, which is where I picked up a habit of checking things twice.
 
